@@ -1,4 +1,3 @@
-# ui/app.py
 import streamlit as st
 from vision.image_loader import load_image
 from vision.ORC_extractor import extract_text_from_image

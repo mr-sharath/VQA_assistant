@@ -1,4 +1,3 @@
-# vision/image_loader.py
 from PIL import Image
 from pdf2image import convert_from_bytes
 import io

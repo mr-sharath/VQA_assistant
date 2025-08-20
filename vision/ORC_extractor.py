@@ -1,4 +1,3 @@
-# vision/ocr_extractor.py
 import pytesseract
 from PIL import Image
 

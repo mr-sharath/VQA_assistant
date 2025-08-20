@@ -1,5 +1,3 @@
-# utils/prompt_builder.py
-
 def build_vqa_prompt(question: str, ocr_text: str = None) -> str:
     """Builds a comprehensive prompt for the VQA task."""
     
