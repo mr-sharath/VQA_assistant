@@ -1,0 +1,7 @@
+# requirements.txt
+streamlit
+google-generativeai
+Pillow
+pytesseract
+pdf2image
+python-dotenv
