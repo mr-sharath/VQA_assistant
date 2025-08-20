@@ -1,6 +1,6 @@
 # 🖼️ Chat With Your Images - A Visual Q\&A Bot
 
-Hey there\! This is a little project I built to let you have a conversation with your images. Ever looked at a dense chart or a scanned document and wished you could just *ask* it a question? Well, now you can.
+Hey there\! This is a little project I built to let you have a conversation with your images. Ever looked at a dense chart or a scanned document and wished you could just *ask* it a question? Well, now you can.s
 
 You upload an image, and this tool, powered by Google's Gemini AI, will answer any natural language question you have about it.
 
@@ -22,6 +22,10 @@ You upload an image, and this tool, powered by Google's Gemini AI, will answer a
 
 -----
 
+## \#\# where you can find this 📁
+I hosted this on my github repo - https://github.com/mr-sharath/VQA_assistant
+
+
 ## \#\# How to Get It Running 🚀
 
 Got the code? Cool. Here’s how to get it running on your machine in 5 steps.
@@ -39,8 +43,6 @@ pip install -r requirements.txt
 This app uses Tesseract to read text from images. You need to install it on your system (it's not a Python package).
 
   * **macOS**: `brew install tesseract`
-  * **Ubuntu/Debian**: `sudo apt update && sudo apt install tesseract-ocr`
-  * **Windows**: Download the installer from [this page](https://www.google.com/search?q=https://github.com/UB-Mannheim/tesseract/wiki). Make sure to add it to your system's PATH during installation.
 
 ### **Step 3: Set Up Your API Key**
 
